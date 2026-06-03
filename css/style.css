@@ -1,0 +1,28 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {background-color:#310C59}
+
+#Logo { float:left;}
+#Icon {float:right;}
+
+#Navigation {clear:both;border-top:Solid black 1px; padding:20px 0px 20px 0px;}
+#Navigation a {font-family:Arial; color:black;margin:10px 0px 0px 50px;}
+
+#Navigation a:hover {color:aliceblue;}
+
+#Text {color:palevioletred; border-bottom:solid 1px black;}
+
+#LeftContent img {border:Solid black 1px;} 
+#LeftContent {font-size:17px;}
+
+#FeaturedServices {border-bottom: thin}
+
+#pannel1 {background-color:rosybrown; margin-right:20px; width:300px; float:left; border-top:solid 25px #4F2A3B}
+#pannel2 {background-color:mistyrose; margin-right:20px; width:300px; float:left; border-top:solid 25px #953785}
+#pannel3 {background-color: moccasin; margin-right:20px; width:300px; float:right;border-top:solid 25px #471718}
+
+#Footer {float:none; clear:both; border-top:Solid black 1px; text-align:center; padding:5px 0px 3px 0px;}
+
+#kotak {background-color:lightyellow; margin:0px auto 0px auto; width:900px;}
+#kotak2 {background-color:lightyellow; margin:0px auto 0px auto; width:1000px;}
